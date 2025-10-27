@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="card shadow p-3">
+  <h3>Client Portfolio</h3>
+  <div class="row mt-3">
+    <div class="col-md-4" *ngFor="let portfolio of portfolios">
+      <div class="card mb-3">
+        <img [src]="portfolio.image_url" class="card-img-top" alt="Portfolio image">
+        <div class="card-body">
+          <h5 class="card-title">{{ portfolio.client }}</h5>
+          <p class="card-text">{{ portfolio.description }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    
+</body>
+</html>

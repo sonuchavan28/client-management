@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="card shadow p-3">
+  <h3>Client Meetings</h3>
+  <button class="btn btn-primary btn-sm mb-3">+ Schedule Meeting</button>
+
+  <table class="table table-bordered">
+    <thead class="table-dark">
+      <tr>
+        <th>#</th>
+        <th>Client</th>
+        <th>Project</th>
+        <th>Date</th>
+        <th>Time</th>
+        <th>Agenda</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let meet of meetings; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ meet.client }}</td>
+        <td>{{ meet.project }}</td>
+        <td>{{ meet.date }}</td>
+        <td>{{ meet.time }}</td>
+        <td>{{ meet.agenda }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+</body>
+</html>
